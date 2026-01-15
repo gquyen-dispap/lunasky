@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNASKY OPTIMIZER | Sức Mạnh Tối Thượng</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <video autoplay muted loop id="myVideo">
+       <source src="{{ url_for('static', filename='bg.mp4') }}" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+<style>
+    /* Tìm đến thẻ header hoặc class chứa cái logo của bạn */
+    header, .navbar {
+        background: transparent !important; /* Xóa màu đen */
+        position: absolute; /* Đẩy nó lên trên cùng của ảnh */
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 10; /* Để nó nổi lên trên ảnh */
+        border: none !important; /* Xóa viền nếu có */
+    }
+
+    /* Đảm bảo body không có khoảng cách thừa */
+    body {
+        margin: 0;
+        padding: 0;
+    }
+</style>
+
+    <div class="content">
+    </div>
+</body>
+
+    <nav>
+        <div class="logo">Lunasky <span> Optimizer <span>PC
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>TỐI ƯU PC ĐẾN <span class="rose-text">CẢNH GIỚI VÔ THƯỢNG</span></h1>
+            <p>Giải phóng toàn bộ hiệu năng máy tính của bạn như sức mạnh của Super Saiyan Rose.</p>
+            <div class="cta-buttons">
+                <a href="https://discord.gg/fHTM9TNGKU" class="main-btn">Liên hệ để mua  </a>
+                
+            </div>
+           <div class="modal-content">
+    <h2 class="modal-title">BẢNG GIÁ <span class="highlight">TỐI ƯU</span></h2>
+    
+    <div class="pricing-container">
+        <!-- Gói 1 -->
+        <div class="pricing-card">
+            <div class="card-header">Vô THƯỢNG</div>
+            <div class="price">100k<span>/vĩnh viễn</span></div>
+            <ul class="features">
+                <li>✔ Super VIP </li>
+                <li>✔ Overclock an toàn</li>
+                <li>✔ Support ưu tiên $$24/7$$</li>
+                <li>✔ Bảo hành trọn đời</li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>  
+            </div>
+
+        </div>
+        <div class="aura-effect"></div>
+    </header>
+
+    <section class="features">
+        <div class="card" data-aos="flip-left">
+            <div class="icon">⚡</div>
+            <h3>Tốc độ ánh sáng</h3>
+            <p>Giảm giật lag trong 1 nốt nhạc.</p>
+        </div>
+        <div class="card" data-aos="flip-up" data-aos-delay="200">
+            <div class="icon">🛡️</div>
+            <h3>Bảo mật tuyệt đối</h3>
+            <p>Dọn dẹp mã độc và file rác.</p>
+        </div>
+        <div class="card" data-aos="flip-right" data-aos-delay="400">
+            <div class="icon">🔥</div>
+            <h3>FPS Cực đỉnh</h3>
+            <p>Tăng tối đa khung hình khi chơi game.</p>
+        <div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000 });
+    </script>
+<!-- Chèn đoạn này vào TRƯỚC thẻ </body> -->
+<div class="trust-sidebar">
+    <div class="trust-badge">
+        <i class="fas fa-shield-alt"></i>
+        <span>An Toàn & Bảo Mật</span>
+    </div>
+    <div class="trust-content">
+        <div class="trust-stat">
+            <strong>100%</strong>
+            <p>Bảo hành</p>
+        </div>
+        <hr>
+        <div class="trust-stat">
+            <strong>Real-time</strong>
+            <p>Xử lý tức thì</p>
+        </div>
+        <hr>
+        <div class="trust-stat">
+            <strong>Uy Tín</strong>
+            <p>Có 1-0-2 tại VN</p>
+        </div>
+    </div>
+</div>
+
+<style>
+    .trust-sidebar {
+        position: fixed;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 150px;
+        background: rgba(0, 0, 0, 0.8);
+        border: 1px solid #ff007f;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 0 15px rgba(255, 0, 127, 0.3);
+        z-index: 1000;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    .trust-badge {
+        color: #ff007f;
+        font-weight: bold;
+        margin-bottom: 15px;
+        font-size: 13px;
+    }
+
+    .trust-badge i {
+        display: block;
+        font-size: 24px;
+        margin-bottom: 5px;
+    }
+
+    .trust-stat strong {
+        display: block;
+        color: #00f2fe; /* Màu xanh neon cho nổi bật */
+        font-size: 18px;
+    }
+
+    .trust-stat p {
+        font-size: 11px;
+        margin: 5px 0;
+        opacity: 0.8;
+    }
+
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin: 10px 0;
+    }
+</style>
+<!-- Cuối cùng mới là 2 thẻ này -->
+</body>
+</html>
+
+    </div>
+</div>
+<style>/* Khung uy tín bên phải */
+.trust-sidebar {
+    position: fixed; /* Cố định vị trí */
+    right: 20px; /* Cách lề phải 20px */
+    top: 50%; /* Nằm ở giữa chiều dọc */
+    transform: translateY(-50%); /* Căn chỉnh chính xác giữa */
+    width: 150px; /* Độ rộng nhỏ gọn */
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+    z-index: 999; /* Luôn nằm trên cùng */
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Phần tiêu đề xanh phía trên */
+.trust-badge {
+    background: #007bff; /* Màu xanh uy tín */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.trust-badge i {
+    font-size: 18px;
+}
+
+/* Phần nội dung chi tiết */
+.trust-content {
+    text-align: center;
+    padding: 10px;
+}
+
+.trust-stat strong {
+    display: block;
+    color: #28a745; /* Màu xanh lá (an toàn) */
+    font-size: 14px;
+}
+
+.trust-stat strong {
+    display: block;
+    color: #28a745; /* Màu xanh lá (an toàn) */
+    font-size: 14px;
+}
+
+.trust-stat p {
+    margin: 0;
+    font-size: 11px;
+    color: #6c757d;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #f0f0f0;
+    margin: 5px 0;
+}
+
+/* Ẩn bớt trên điện thoại để khỏi che màn hình */
+@media (max-width: 768px) {
+    .trust-sidebar {
+        display: none;
+    }
+}
+</style>
+</html>
+<!-- 1. Thẻ nhạc: Dùng file bgg.mp3 trong thư mục static của bạn -->
+<audio id="bgMusic" loop>
+    <source src="{{ url_for('static', filename='bgg.mp3') }}" type="audio/mpeg">
+</audio>
+
+<!-- 2. Nút bấm: Đã sửa ID thành music-icon (không có dấu cách) -->
+<div id="music-btn" onclick="toggleMusic()" style="position: fixed; bottom: 20px; left: 20px; z-index: 9999; cursor: pointer; background: rgba(0,0,0,0.7); width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid #ff007f; box-shadow: 0 0 10px #ff007f;">
+    <span id="music-icon" style="font-size: 20px; color: white;">🔇</span>
+</div>
+
+<!-- 3. Script điều khiển -->
+<script>
+    function toggleMusic() {
+        var audio = document.getElementById("bgMusic");
+        var icon = document.getElementById("music-icon");
+
+        if (audio.paused) {
+            audio.play().then(() => {
+                icon.innerHTML = "🔊";
+                icon.style.color = "#ff007f";
+            }).catch(err => {
+                alert("Vui lòng click lên màn hình trước khi bật nhạc!");
+            });
+        } else {
+            audio.pause();
+            icon.innerHTML = "🔇";
+            icon.style.color = "white";
+        }
+    }
+</script>
